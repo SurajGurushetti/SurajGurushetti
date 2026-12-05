@@ -1,162 +1,69 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:09090B,45:312E81,100:7C3AED&section=header&stroke=8B5CF6&animation=twinkling" width="100%" alt="Header banner"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=42&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&repeat=false&width=850&height=90&lines=SURAJ+GURUSHETTI" alt="Suraj Gurushetti"/><img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=24&duration=2600&pause=900&color=F5F3FF&center=true&vCenter=true&width=850&height=50&lines=Software+Tester+%7C+QA+Automation+Engineer;Manual+Testing+%7C+Automation+Testing;Selenium+WebDriver+%7C+Java+%7C+TestNG;API+Testing+%7C+Postman+%7C+SQL;Building+Quality+Through+Testing" alt="Animated introduction"/>
-<img src="https://img.shields.io/badge/ROLE-QA%20AUTOMATION-0284C7?style=for-the-badge&labelColor=020617" alt="Role"/>
-<img src="https://img.shields.io/badge/LEVEL-FRESHER-0284C7?style=for-the-badge&labelColor=020617" alt="Career level"/>
-<img src="https://img.shields.io/badge/FOCUS-TESTING%20%C2%B7%20AUTOMATION-0284C7?style=for-the-badge&labelColor=020617" alt="Focus"/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,50:0F3460,100:0891B2&section=header&animation=fadeIn" width="100%" alt="Header banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=2500&color=67E8F9&center=true&vCenter=true&repeat=false&width=850&height=75&lines=SURAJ+GURUSHETTI" alt="Suraj Gurushetti"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Software+Tester+%7C+QA+Engineer;Manual+Testing+%7C+Automation+Testing;Selenium+%7C+Java+%7C+TestNG;API+Testing+%7C+Postman+%7C+SQL" alt="Animated introduction"/>  <img src="https://img.shields.io/badge/ROLE-QA%20ENGINEER-0891B2?style=for-the-badge&labelColor=020617" alt="Role"/>
+  <img src="https://img.shields.io/badge/LEVEL-FRESHER-0891B2?style=for-the-badge&labelColor=020617" alt="Level"/>
+  <img src="https://img.shields.io/badge/FOCUS-TEST%20AUTOMATION-0891B2?style=for-the-badge&labelColor=020617" alt="Focus"/>  <a href="https://github.com/SurajGurushetti"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/suraj-gurushetti"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:surajgurushetti@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=SurajGurushetti&style=flat-square&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>👨‍💻 About Me
+I am a B.Tech graduate in Artificial Intelligence & Data Science (2026) with a CGPA of 8.35, seeking entry-level opportunities as a Software Tester / QA Engineer.
+
+I have practical knowledge of Manual Testing, Automation Testing, API Testing, Core Java and SQL. I have applied these skills through Timesheet Management and E-Commerce Web Application projects, with a focus on test execution, defect identification and software quality.
+🛠️ Technical Skills
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,selenium,maven,jenkins,git,github,postman&theme=dark" alt="Technology stack"/>
+</div>Area	Skills
+Manual Testing	Functional, Integration, System, Regression, Performance, Smoke, Sanity, UI, UAT, Retesting
+Testing Fundamentals	SDLC, STLC, Test Planning, Test Scenarios, Test Case Design, RTM, RCA, Defect Life Cycle, Agile Scrum
+Core Java	Data Types, Loops, Decision Making, OOPs, Exception Handling, Collections
+SQL	Joins, Subqueries, Correlated Subqueries, Aggregate and Single-Row Functions, Normalization
+Selenium WebDriver	Locators, XPath, CSS, Relative Locators, WebElement Methods, Waits, Actions, Select, JavaScript Executor, Frames, Alerts, Windows, Screenshots
+Automation Frameworks	TestNG, POM, PageFactory, Data-Driven Testing, Apache POI, Excel, Extent Reports
+API Testing	Postman, REST, SOAP, HTTP Methods, Status Codes, JSON, XML, Assertions, API Test Case Design
+Build & CI/CD	Maven, Jenkins, Git, GitHub, Continuous Integration
+Defect Tracking	JIRA
 
 
-<a href="https://github.com/SurajGurushetti"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=SurajGurushetti&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/></div><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=ABOUT+ME" alt="About me"/>
-</div><table>
-<tr>
-<td width="58%" valign="top">Hello, I'm Suraj 👋
-I am a final-year Engineering student specializing in Artificial Intelligence and Data Science, with a strong interest in Software Testing and Quality Assurance.
+🚀 Featured Projects
+🛒 E-Commerce Web Application — Hybrid Test Automation Framework
+Duration: 4 Weeks
+- Developed Selenium WebDriver automation scripts using Java and TestNG.
+- Implemented Page Object Model (POM) and used PageFactory.
+- Automated login, product search, product selection, add to cart and checkout.
+- Performed data-driven testing using Apache POI and Excel.
+- Executed automated test suites using Jenkins and generated Extent Reports.
+Tech stack: Java · Selenium · TestNG · Maven · POM · PageFactory · Jenkins · Git · GitHub · Apache POI · Excel · Extent Reports
+⏱️ Timesheet Management Tool — Manual Testing
+Duration: 2 Weeks
+- Analyzed requirements for employee time tracking, shifts, performance and reporting.
+- Designed and executed functional, integration and system test cases.
+- Documented and tracked defects using JIRA.
+- Performed retesting and regression testing to verify defect fixes.
+Tech stack: Manual Testing · Functional Testing · JIRA · Agile Scrum
 
-I am currently training in Software Testing at QSpiders, Wakad, building practical skills in manual testing, automation testing, API testing, Java, and SQL.
-
-I enjoy understanding application requirements, designing test cases, identifying defects, and automating repetitive test scenarios.
-- 🧪 Manual Testing and Software Testing Fundamentals
-- ☕ Core Java and Object-Oriented Programming
-- 🌐 Selenium WebDriver Automation
-- 🔄 TestNG, Maven, and Page Object Model (POM)
-- 🔌 REST API Testing using Postman
-- 🗄️ Oracle SQL and Database Testing
-- 🐞 Defect Reporting and Tracking using JIRA
-- 📂 Version Control using Git and GitHub
-</td>
-<td width="42%" valign="top">name: Suraj Gurushetti
-role: Aspiring QA Automation Engineer
-education: AI & Data Science Engineering
-training: QSpiders, Wakad
-
-skills:
-  testing:
-    - Manual Testing
-    - Automation Testing
-    - API Testing
-  programming:
-    - Core Java
-    - SQL
-  tools:
-    - Selenium WebDriver
-    - TestNG
-    - Maven
-    - Postman
-    - JIRA
-    - Git / GitHub
-
-career_goal: QA / Software Testing
-</td>
-</tr>
-</table>Career objective: To begin my career as a Software Tester / QA Automation Engineer, contribute to product quality, and continue growing in test automation and API testing.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=TECH+STACK" alt="Tech stack"/>
-</div><div align="center"><img src="https://skillicons.dev/icons?i=java,selenium,maven,git,github,eclipse,mysql,postman&theme=dark&perline=8" alt="Technology skills"/>
+Explore my repositories
+🎓 Education
+Qualification	Year	Score
+B.Tech — Artificial Intelligence & Data Science	2026	8.35 CGPA
+Diploma — Computer Technology	2023	76.57%
 
 
-Area	Skills and tools
-Manual Testing	SDLC, STLC, test planning, test case design, test execution, defect life cycle, functional testing, regression testing
-Programming	Core Java, OOP concepts, exception handling, collections
-Automation Testing	Selenium WebDriver, locators, XPath, waits, Actions class, alerts, frames, windows, dropdowns
-Frameworks	TestNG, Page Object Model (POM), Data-Driven Testing
-API Testing	REST APIs, HTTP methods, status codes, headers, JSON, JSONPath, Postman
-Database Testing	Oracle SQL, joins, subqueries, constraints, functions, grouping
-Tools	JIRA, Maven, Eclipse, Git, GitHub
+📜 Certifications
+- Microsoft Certified: Azure Fundamentals (AZ-900) — Microsoft
+- Certified Software Test Engineer — QSpiders (TestYantra Software Solutions Pvt. Ltd.)
+📊 GitHub Analytics
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SurajGurushetti&show_icons=true&hide_border=true&bg_color=020617&title_color=67E8F9&text_color=E2E8F0&icon_color=38BDF8" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajGurushetti&layout=compact&hide_border=true&bg_color=020617&title_color=67E8F9&text_color=E2E8F0" alt="Top languages"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=SurajGurushetti&hide_border=true&background=020617&ring=0891B2&fire=67E8F9&currStreakLabel=67E8F9&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=38BDF8&dates=94A3B8" alt="Contribution streak"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SurajGurushetti&bg_color=020617&color=67E8F9&line=0891B2&point=E2E8F0&hide_border=true&area=true" alt="Contribution graph"/>
+</div>🤝 Let's Connect
+Open to entry-level Software Testing and QA Engineering opportunities.
 
-
-</div><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=FEATURED+PROJECTS" alt="Featured projects"/>
-</div><table>
-<tr>
-<td width="50%" valign="top">🛒 Selenium Automation Framework
-A test automation project for validating key e-commerce application workflows using Selenium WebDriver and Java.
-
-Key work
-- Automated login and product search.
-- Automated product selection and add-to-cart.
-- Covered checkout workflow scenarios.
-- Organized automation code using Page Object Model.
-- Used TestNG for test execution.
-- Practiced data-driven testing with Apache POI and Excel test data.
-- Used Maven for project and dependency management.
-Tools: Java · Selenium WebDriver · TestNG · Maven · POM · Apache POI
-
-View repository
-</td>
-<td width="50%" valign="top">⏱️ Timesheet Management Tool
-A web-based application testing project focused on employee time tracking, shifts, performance, and reporting.
-
-Key work
-- Tested employee-related functionalities.
-- Validated time-tracking features.
-- Checked shift-management workflows.
-- Verified performance and reporting modules.
-- Identified and documented defects.
-- Tracked defects using JIRA.
-Tools: Manual Testing · Test Cases · JIRA · Agile / Scrum
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">🛍️ Online Shopping Portal
-A functional testing project for an e-commerce application.
-
-Key work
-- Tested product search and selection.
-- Validated shopping and cart functionality.
-- Checked payment-related workflows.
-- Prepared and executed test cases.
-- Reported defects and tracked their status.
-Tools: Manual Testing · Functional Testing · JIRA · Agile / Scrum
-</td>
-<td width="50%" valign="top">🔌 API Testing Practice
-Hands-on practice of REST API testing using Postman.
-
-Key work
-- Practiced GET, POST, PUT, PATCH, and DELETE methods.
-- Validated HTTP status codes and response bodies.
-- Checked JSON response data.
-- Practiced JSONPath expressions.
-- Worked with request headers and authentication.
-- Created and executed Postman requests.
-Tools: Postman · REST API · JSON · JSONPath
-</td>
-</tr>
-</table><div align="center">
-<a href="https://github.com/SurajGurushetti?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Repositories-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=020617" alt="Explore repositories"/></a>
-</div><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=GITHUB+ANALYTICS" alt="GitHub analytics"/><a href="https://github.com/SurajGurushetti">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SurajGurushetti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/SurajGurushetti">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajGurushetti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</a>
-
-
-<img width="75%" src="https://streak-stats.demolab.com?user=SurajGurushetti&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SurajGurushetti&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Activity" alt="Contribution graph"/>
-</div><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=CERTIFICATIONS+%26+TRAINING" alt="Certifications and training"/>
-</div>- Certified Software Test Engineer — QSpiders.
-- Microsoft Azure Fundamentals — AZ-900.
-- Cisco Networking — Introduction to Packet Tracer.
-- Cisco Python Essentials.
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=CURRENTLY+LEARNING" alt="Currently learning"/><img src="https://img.shields.io/badge/API_Testing-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-<img src="https://img.shields.io/badge/Automation-Rest_Assured-43B02A?style=for-the-badge" alt="Rest Assured"/>
-<img src="https://img.shields.io/badge/Framework-TestNG-0284C7?style=for-the-badge" alt="TestNG"/>
-</div><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:09090B,50:8B5CF6,100:09090B" width="100%" alt=""/><div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=false&width=700&height=55&lines=LET'S+CONNECT" alt="Let's connect"/>Interested in Software Testing, Automation, and Quality Assurance? Let's connect!
-
-<a href="https://github.com/SurajGurushetti"><img src="https://img.shields.io/badge/GitHub-SurajGurushetti-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=3000&pause=1500&color=C4B5FD&center=true&vCenter=true&repeat=false&width=650&height=40&lines=Test.+Automate.+Validate.+Deliver+Quality." alt="Testing tagline"/><img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00C6FF,50:12306B,100:020617" width="100%" alt="Footer banner"/>
+LinkedIn · GitHub · Email
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&color=38BDF8&center=true&vCenter=true&repeat=false&width=650&height=40&lines=Test.+Automate.+Validate.+Deliver+Quality." alt="Testing tagline"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:020617,50:0F3460,100:0891B2" width="100%" alt="Footer banner"/>
 </div>
